@@ -13,6 +13,7 @@
 #include <map>
 #include <vector>
 #include <cassert>
+#include <memory>
 
 #include "BranchChannel.hpp"
 
