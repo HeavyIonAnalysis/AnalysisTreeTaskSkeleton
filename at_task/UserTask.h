@@ -22,6 +22,8 @@
 
 #include "ATI2.hpp"
 
+#include <memory>
+
 class TaskRegistry;
 
 class UserTask {
